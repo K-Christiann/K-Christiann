@@ -6,9 +6,9 @@ Lipa City, Batangas, Philippines.
 I build web applications, IoT systems, and
 AI-assisted software solutions.
 
-🌐 [Visit my portfolio](https://kcbport.site/)
-
 Teaching is a big part of how I think about development. If I can't explain why something works, I probably don't understand it well enough yet.
+
+🌐 [Visit my portfolio](https://kcbport.site/)
 
 ### Current stack
 
