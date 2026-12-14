@@ -1,10 +1,12 @@
-# Kyle Christian Belono
+## Hi, I'm Kyle Christian Belono 👋
 
-**Frontend Developer & IT Instructor**
+Full-Stack Developer and IT Instructor based in
+Lipa City, Batangas, Philippines.
 
-I'm a developer who teaches, and a teacher who never stopped building.
+I build web applications, IoT systems, and
+AI-assisted software solutions.
 
-I like turning practical problems into software that people can understand and actually use. Most of my recent work has been around responsive React applications, authentication, data-heavy interfaces, permissions, and the small product decisions that make a system feel simpler.
+🌐 [Visit my portfolio](https://kcbport.site/)
 
 Teaching is a big part of how I think about development. If I can't explain why something works, I probably don't understand it well enough yet.
 
