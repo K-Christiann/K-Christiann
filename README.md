@@ -117,4 +117,4 @@ Most of what I learn comes from building something, finding the parts that don't
 
 ## Find me elsewhere
 
-[Portfolio](https://kcbport.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/kcbelono) · [Email](mailto:kaelchristian15@gmail.com)
+[Portfolio](https://kcbport.site/) · [LinkedIn](https://www.linkedin.com/in/kcbelono) · [Email](mailto:kaelchristian15@gmail.com)
